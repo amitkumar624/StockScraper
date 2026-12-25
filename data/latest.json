@@ -1,6 +1,5590 @@
 {
-  "run_date": null,
-  "as_of": null,
-  "coverage_label": null,
-  "stocks": []
+  "run_date": "2026-12-25",
+  "as_of": "2026-12-24",
+  "coverage_label": "157/159 complete in both sources; Tickertape 99.31%, Moneycontrol 100%",
+  "coverage": {
+    "requested": 159,
+    "captured_both": 159,
+    "complete_both": 157,
+    "tickertape_incomplete": [
+      "WOCKPHARMA",
+      "A2ZINFRA"
+    ],
+    "moneycontrol_incomplete": []
+  },
+  "anomaly_rows": 64,
+  "profiles": [
+    "Value",
+    "Growth",
+    "Quality",
+    "Momentum",
+    "Defensive"
+  ],
+  "stocks": [
+    {
+      "ticker": "HDFCBANK",
+      "profiles": {
+        "Value": {
+          "score": 40.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 36.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 38.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 47.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ICICIBANK",
+      "profiles": {
+        "Value": {
+          "score": 43.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 38.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 50.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 40.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 50.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "RELIANCE",
+      "profiles": {
+        "Value": {
+          "score": 45.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 40.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 51.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 38.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 50.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "BHARTIARTL",
+      "profiles": {
+        "Value": {
+          "score": 46,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 44.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 52.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 42.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 51.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "LT",
+      "profiles": {
+        "Value": {
+          "score": 46.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 43.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 52.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 43.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 54.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "SBIN",
+      "profiles": {
+        "Value": {
+          "score": 39.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 34,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 45.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 36.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "INFY",
+      "profiles": {
+        "Value": {
+          "score": 40.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 33.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 48.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 29.9,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 47.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "AXISBANK",
+      "profiles": {
+        "Value": {
+          "score": 38.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 35.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 43,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 38.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 43,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "KOTAKBANK",
+      "profiles": {
+        "Value": {
+          "score": 39.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 33.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 35.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 47.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "M&M",
+      "profiles": {
+        "Value": {
+          "score": 42.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 38.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 49.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 39.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 48.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ADANIENT",
+      "profiles": {
+        "Value": {
+          "score": 33.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 30.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 40.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 29.7,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 38.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ADANIPORTS",
+      "profiles": {
+        "Value": {
+          "score": 43.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 40.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 50.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 40.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 49.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "APOLLOHOSP",
+      "profiles": {
+        "Value": {
+          "score": 51.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 48.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 58.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 48.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 60.4,
+          "grade": "Buy",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ASIANPAINT",
+      "profiles": {
+        "Value": {
+          "score": 36.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 33.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 45,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 30.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 42.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "BSE",
+      "profiles": {
+        "Value": {
+          "score": 50.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 50.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 58.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 50.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 59.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "BAJAJ-AUTO",
+      "profiles": {
+        "Value": {
+          "score": 42.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 38.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 49.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 37.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 49.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "BAJFINANCE",
+      "profiles": {
+        "Value": {
+          "score": 39.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 37.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 45.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 37.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "BAJAJFINSV",
+      "profiles": {
+        "Value": {
+          "score": 35.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 33.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 40,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 32.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 39.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "BEL",
+      "profiles": {
+        "Value": {
+          "score": 49.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 46,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 56.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 46.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 55.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "CIPLA",
+      "profiles": {
+        "Value": {
+          "score": 35.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 33.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 42.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 35.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 43.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "COALINDIA",
+      "profiles": {
+        "Value": {
+          "score": 37.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 32.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 43.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 30.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 40.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "DRREDDY",
+      "profiles": {
+        "Value": {
+          "score": 30.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 26.9,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 38.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 25.7,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 36.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "EICHERMOT",
+      "profiles": {
+        "Value": {
+          "score": 46,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 43.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 53.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 44.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 54.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ETERNAL",
+      "profiles": {
+        "Value": {
+          "score": 50.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 54.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 56,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 50.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 56.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "GRASIM",
+      "profiles": {
+        "Value": {
+          "score": 35.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 30.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 40.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 35,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 41.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "HCLTECH",
+      "profiles": {
+        "Value": {
+          "score": 38.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 32.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 46.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 29.3,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "HDFCLIFE",
+      "profiles": {
+        "Value": {
+          "score": 42.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 42,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 41.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "HINDALCO",
+      "profiles": {
+        "Value": {
+          "score": 47.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 46.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 52.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 44.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 52.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "HINDUNILVR",
+      "profiles": {
+        "Value": {
+          "score": 37.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 33.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 45.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 33.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 45.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ITC",
+      "profiles": {
+        "Value": {
+          "score": 35.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 32.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 42.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 32.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 42.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "INDIGO",
+      "profiles": {
+        "Value": {
+          "score": 36,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 38.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 41.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 36.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 38.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "JSWSTEEL",
+      "profiles": {
+        "Value": {
+          "score": 48.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 41.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 56.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 40.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 57.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "JIOFIN",
+      "profiles": {
+        "Value": {
+          "score": 27.8,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 28,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 31.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 26.1,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 29.5,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "MARUTI",
+      "profiles": {
+        "Value": {
+          "score": 40.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 36.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 48.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 35.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "MAXHEALTH",
+      "profiles": {
+        "Value": {
+          "score": 49.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 47.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 55.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 47.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 56.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "NTPC",
+      "profiles": {
+        "Value": {
+          "score": 43.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 37.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 49.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 38.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 47.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "NESTLEIND",
+      "profiles": {
+        "Value": {
+          "score": 39.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 35,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 34.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 44.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ONGC",
+      "profiles": {
+        "Value": {
+          "score": 52.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 44.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 56.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 41.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 56.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "POWERGRID",
+      "profiles": {
+        "Value": {
+          "score": 43.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 40.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 50.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 41.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 50.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "SBILIFE",
+      "profiles": {
+        "Value": {
+          "score": 36.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 36.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 42.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 34.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 39.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "SHRIRAMFIN",
+      "profiles": {
+        "Value": {
+          "score": 35.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 33.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 39.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 34.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 37.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "SUNPHARMA",
+      "profiles": {
+        "Value": {
+          "score": 44.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 43.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 50.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 45,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 50,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "TCS",
+      "profiles": {
+        "Value": {
+          "score": 40.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 34.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 48.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 31.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 48.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "TATACONSUM",
+      "profiles": {
+        "Value": {
+          "score": 45,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 42.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 51.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 41.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 51.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "TMPV",
+      "profiles": {
+        "Value": {
+          "score": 21.4,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 18.7,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 27.5,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 18.3,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 27,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "TATASTEEL",
+      "profiles": {
+        "Value": {
+          "score": 45.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 40.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 52.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 37.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 51.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "TECHM",
+      "profiles": {
+        "Value": {
+          "score": 43.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 38.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 51.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 35.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 51.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "TITAN",
+      "profiles": {
+        "Value": {
+          "score": 50.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 49.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 57.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 50.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 57.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "TRENT",
+      "profiles": {
+        "Value": {
+          "score": 47.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 44.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 54.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 43.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 54.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ULTRACEMCO",
+      "profiles": {
+        "Value": {
+          "score": 41.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 38.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 48.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 37.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "MCX",
+      "profiles": {
+        "Value": {
+          "score": 50.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 48.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 58.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 48.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 58.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "LAURUSLABS",
+      "profiles": {
+        "Value": {
+          "score": 50.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 46.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 59.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 45.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 62.3,
+          "grade": "Buy",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "FEDERALBNK",
+      "profiles": {
+        "Value": {
+          "score": 36.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 31.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 44,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 31.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 43.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "PAYTM",
+      "profiles": {
+        "Value": {
+          "score": 37.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 36.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 43.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 33.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 41.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "INDHOTEL",
+      "profiles": {
+        "Value": {
+          "score": 44.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 41.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 52.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 41.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 51.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "PERSISTENT",
+      "profiles": {
+        "Value": {
+          "score": 34.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 32.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 43.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 29.8,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 41.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "HEROMOTOCO",
+      "profiles": {
+        "Value": {
+          "score": 39.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 35,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 32.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "BHEL",
+      "profiles": {
+        "Value": {
+          "score": 50,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 49.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 57.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 47.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 60.3,
+          "grade": "Buy",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "INDUSINDBK",
+      "profiles": {
+        "Value": {
+          "score": 40.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 39.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 46.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 39.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 47.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "AUBANK",
+      "profiles": {
+        "Value": {
+          "score": 34.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 31.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 41.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 29.9,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 41.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "APLAPOLLO",
+      "profiles": {
+        "Value": {
+          "score": 43.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 38.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 52,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 35.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 50.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ASHOKLEY",
+      "profiles": {
+        "Value": {
+          "score": 30.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 29,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 35.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 29,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 34,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "AUROPHARMA",
+      "profiles": {
+        "Value": {
+          "score": 49.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 45.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 56.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 45.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 58.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "BHARATFORG",
+      "profiles": {
+        "Value": {
+          "score": 35.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 33.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 43.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 32,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 43.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "DABUR",
+      "profiles": {
+        "Value": {
+          "score": 35.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 31.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 42.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 29.3,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 40.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "DIXON",
+      "profiles": {
+        "Value": {
+          "score": 38.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 35.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 45.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 32.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 44.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "NYKAA",
+      "profiles": {
+        "Value": {
+          "score": 49.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 49.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 56.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 46,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 59.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "FORTIS",
+      "profiles": {
+        "Value": {
+          "score": 47.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 44,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 54.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 44.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 55.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "GVT&D",
+      "profiles": {
+        "Value": {
+          "score": 48.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 43.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 55.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 42.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 54.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "GMRAIRPORT",
+      "profiles": {
+        "Value": {
+          "score": 29.8,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 27.9,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 36.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 26.4,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 33.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "GLENMARK",
+      "profiles": {
+        "Value": {
+          "score": 44.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 43.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 51.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 43.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 52.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "GODREJPROP",
+      "profiles": {
+        "Value": {
+          "score": 29.5,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 29.6,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 35.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 28,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 33.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "HAVELLS",
+      "profiles": {
+        "Value": {
+          "score": 38.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 35.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 45.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 33.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 44,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "HINDPETRO",
+      "profiles": {
+        "Value": {
+          "score": 36.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 28.3,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 44.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 30.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ICICIGI",
+      "profiles": {
+        "Value": {
+          "score": 38.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 32.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 46.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 30.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "IDFCFIRSTB",
+      "profiles": {
+        "Value": {
+          "score": 38.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 37.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 44.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 34.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 42.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "INDUSTOWER",
+      "profiles": {
+        "Value": {
+          "score": 37.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 32.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 45.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 29.6,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 43.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "NAUKRI",
+      "profiles": {
+        "Value": {
+          "score": 41.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 34.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 49.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 34.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 48.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "JSWENERGY",
+      "profiles": {
+        "Value": {
+          "score": 37.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 34.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 44.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 32.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 43.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "LUPIN",
+      "profiles": {
+        "Value": {
+          "score": 40.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 37,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 49.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 35.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 49.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "MANKIND",
+      "profiles": {
+        "Value": {
+          "score": 43.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 40,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 51.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 39.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 52.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "MARICO",
+      "profiles": {
+        "Value": {
+          "score": 43.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 42.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 50.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 44,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 49.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "MFSL",
+      "profiles": {
+        "Value": {
+          "score": 45.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 48.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 49.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 47.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 47.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "NHPC",
+      "profiles": {
+        "Value": {
+          "score": 37.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 32.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 45,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 30.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 44.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "NMDC",
+      "profiles": {
+        "Value": {
+          "score": 36.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 31.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 43.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 29.4,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 41,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "NATIONALUM",
+      "profiles": {
+        "Value": {
+          "score": 49.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 43.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 57.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 40.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 55.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "OIL",
+      "profiles": {
+        "Value": {
+          "score": 38.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 33.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 44.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 31.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 42,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "POLICYBZR",
+      "profiles": {
+        "Value": {
+          "score": 45.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 42.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 52.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 41.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 53.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "PHOENIXLTD",
+      "profiles": {
+        "Value": {
+          "score": 44.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 42.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 52.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 43.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 52.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "PRESTIGE",
+      "profiles": {
+        "Value": {
+          "score": 36.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 35.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 42.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 35,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 40.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "RECLTD",
+      "profiles": {
+        "Value": {
+          "score": 37.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 30.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 42.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 31.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 40.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "SRF",
+      "profiles": {
+        "Value": {
+          "score": 39,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 34.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 46.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 32.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 45.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "SUZLON",
+      "profiles": {
+        "Value": {
+          "score": 42.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 39.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 48.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 40.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 45.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "SWIGGY",
+      "profiles": {
+        "Value": {
+          "score": 36.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 36,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 41.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 35.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 41.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "TIINDIA",
+      "profiles": {
+        "Value": {
+          "score": 33.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 29.4,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 41.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 28.9,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 38.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "UPL",
+      "profiles": {
+        "Value": {
+          "score": 40.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 36.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 46.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 34.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 43.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "UNITDSPR",
+      "profiles": {
+        "Value": {
+          "score": 36.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 33.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 44.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 31.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 41.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "VMM",
+      "profiles": {
+        "Value": {
+          "score": 41,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 39.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 37.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 44.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "WAAREEENER",
+      "profiles": {
+        "Value": {
+          "score": 38,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 37.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 44.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 34.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 41.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "YESBANK",
+      "profiles": {
+        "Value": {
+          "score": 37.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 30.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 29.4,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 49.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "SONACOMS",
+      "profiles": {
+        "Value": {
+          "score": 41,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 39.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 48.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 40,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 49.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "NAVINFLUOR",
+      "profiles": {
+        "Value": {
+          "score": 50,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 47,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 58.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 45.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 60.3,
+          "grade": "Buy",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ATHERENERG",
+      "profiles": {
+        "Value": {
+          "score": 42.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 41.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 41.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 49.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "KARURVYSYA",
+      "profiles": {
+        "Value": {
+          "score": 40.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 34.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 35.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "WELCORP",
+      "profiles": {
+        "Value": {
+          "score": 43.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 42.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 48.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 44.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 47.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "DELHIVERY",
+      "profiles": {
+        "Value": {
+          "score": 44.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 43.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 50.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 40,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 49,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "GLAND",
+      "profiles": {
+        "Value": {
+          "score": 43.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 39.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 51.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 37.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 51.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "CDSL",
+      "profiles": {
+        "Value": {
+          "score": 37.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 32.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 46.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 30.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "SAILIFE",
+      "profiles": {
+        "Value": {
+          "score": 45.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 41.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 54,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 40.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 56.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ANGELONE",
+      "profiles": {
+        "Value": {
+          "score": 31,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 30.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 35.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 31.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 35.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ACUTAAS",
+      "profiles": {
+        "Value": {
+          "score": 48.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 47.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 57.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 47.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 58.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "AEGISLOG",
+      "profiles": {
+        "Value": {
+          "score": 43.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 40.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 51.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 41.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 53.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "AFFLE",
+      "profiles": {
+        "Value": {
+          "score": 42.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 40.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 48.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 39.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ARE&M",
+      "profiles": {
+        "Value": {
+          "score": 30.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 26.7,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 37.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 24.8,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 34.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "AMBER",
+      "profiles": {
+        "Value": {
+          "score": 29.4,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 31.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 34.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 29.9,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 30.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ANANDRATHI",
+      "profiles": {
+        "Value": {
+          "score": 34.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 31.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 43.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 31.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 45.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "APOLLOTYRE",
+      "profiles": {
+        "Value": {
+          "score": 47.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 42.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 53.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 42.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 54.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "BANDHANBNK",
+      "profiles": {
+        "Value": {
+          "score": 31.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 30.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 37.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 27.9,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 35.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "CUB",
+      "profiles": {
+        "Value": {
+          "score": 39.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 33.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 46.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 33.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 45.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "CAMS",
+      "profiles": {
+        "Value": {
+          "score": 44.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 40.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 52.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 39.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 51.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "CROMPTON",
+      "profiles": {
+        "Value": {
+          "score": 46.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 51.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 50.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 51.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 47.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "LALPATHLAB",
+      "profiles": {
+        "Value": {
+          "score": 39.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 37.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 35.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "GESHIP",
+      "profiles": {
+        "Value": {
+          "score": 50.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 44.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 56,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 43.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 54.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "HFCL",
+      "profiles": {
+        "Value": {
+          "score": 41.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 41.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 45.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 38.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 45,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "HSCL",
+      "profiles": {
+        "Value": {
+          "score": 39.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 35.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 45.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 34.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 45.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "IIFL",
+      "profiles": {
+        "Value": {
+          "score": 39,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 32.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 43.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 31.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 44.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "IGL",
+      "profiles": {
+        "Value": {
+          "score": 28.2,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 24.5,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 34.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 23.3,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 32.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "INOXWIND",
+      "profiles": {
+        "Value": {
+          "score": 32.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 32.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 36,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 33.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 33.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "KPITTECH",
+      "profiles": {
+        "Value": {
+          "score": 33.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 30.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 40.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 28.9,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 41,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "KAYNES",
+      "profiles": {
+        "Value": {
+          "score": 26.3,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 24.4,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 33.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 21.7,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 33,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "KFINTECH",
+      "profiles": {
+        "Value": {
+          "score": 41.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 38.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 49.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 37.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 48.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "KIRLOSENG",
+      "profiles": {
+        "Value": {
+          "score": 34.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 30.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 41.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 31.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 39.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "MTARTECH",
+      "profiles": {
+        "Value": {
+          "score": 51.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 52.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 56.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 51.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 56.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "MANAPPURAM",
+      "profiles": {
+        "Value": {
+          "score": 34.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 34.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 38.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 33,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 37.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "NATCOPHARM",
+      "profiles": {
+        "Value": {
+          "score": 38.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 33.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 45.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 35.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "NBCC",
+      "profiles": {
+        "Value": {
+          "score": 41.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 37.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 37.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 45.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "NEULANDLAB",
+      "profiles": {
+        "Value": {
+          "score": 41.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 40.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 48.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 43.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 48.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ONESOURCE",
+      "profiles": {
+        "Value": {
+          "score": 40.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 40.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 45.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 36.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 44.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "PGEL",
+      "profiles": {
+        "Value": {
+          "score": 30,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 30.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 35.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 29.4,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 33.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "PNBHOUSING",
+      "profiles": {
+        "Value": {
+          "score": 35.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 29.6,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 40.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 30.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 40.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "PPLPHARMA",
+      "profiles": {
+        "Value": {
+          "score": 42.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 45.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 44.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 47.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "POONAWALLA",
+      "profiles": {
+        "Value": {
+          "score": 41,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 40.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 45.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 40.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 48.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "RBLBANK",
+      "profiles": {
+        "Value": {
+          "score": 37.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 33.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 44.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 35.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 47.1,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "REDINGTON",
+      "profiles": {
+        "Value": {
+          "score": 41.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 37.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 36.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 45.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "SYNGENE",
+      "profiles": {
+        "Value": {
+          "score": 35.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 32.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 42.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 33.5,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 43.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "TDPOWERSYS",
+      "profiles": {
+        "Value": {
+          "score": 46.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 43.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 52.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 42.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 52.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "TATACHEM",
+      "profiles": {
+        "Value": {
+          "score": 19.1,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 19.1,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 24.3,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 16.6,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 22.1,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "TATAELXSI",
+      "profiles": {
+        "Value": {
+          "score": 28.7,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 25.1,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 37,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 21.8,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 34.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "TATATECH",
+      "profiles": {
+        "Value": {
+          "score": 31,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 29.6,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 38.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 26.6,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 36.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "WOCKPHARMA",
+      "profiles": {
+        "Value": {
+          "score": 31.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 25.9,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 39.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 26,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 40.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "GAIL",
+      "profiles": {
+        "Value": {
+          "score": 47,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 43.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 52.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 41.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 52.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "SJS",
+      "profiles": {
+        "Value": {
+          "score": 51.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 47.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 59.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 48.7,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 60.4,
+          "grade": "Buy",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "CESC",
+      "profiles": {
+        "Value": {
+          "score": 42.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 39.1,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.4,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 39.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 46.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ZYDUSWELL",
+      "profiles": {
+        "Value": {
+          "score": 34.8,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 34.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 40.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 31.9,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 37.3,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "RATEGAIN",
+      "profiles": {
+        "Value": {
+          "score": 46.2,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 48.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 49.9,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 47.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 47.6,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "LGEINDIA",
+      "profiles": {
+        "Value": {
+          "score": 40.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 39,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 47.5,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 37.2,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 44.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "ROSSARI",
+      "profiles": {
+        "Value": {
+          "score": 41.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 37.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 48,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 37.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 49.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "JPL",
+      "profiles": {
+        "Value": {
+          "score": 46.3,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 38.4,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 54.8,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 36.6,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 54,
+          "grade": "Hold",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    },
+    {
+      "ticker": "A2ZINFRA",
+      "profiles": {
+        "Value": {
+          "score": 19.4,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 17.9,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 24.5,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 18.9,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 24.7,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        }
+      }
+    }
+  ]
 }
