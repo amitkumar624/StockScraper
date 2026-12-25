@@ -1,0 +1,104 @@
+{
+  "run_date": "2026-12-25",
+  "as_of": "2026-12-24",
+  "scope": "Incremental portfolio addition only; original 159-stock run retained",
+  "ticker": "IDEA",
+  "company": "Vodafone Idea Ltd",
+  "isin": "INE669E01016",
+  "sources": [
+    {
+      "url": "https://www.tickertape.in/stocks/vodafone-idea-VODA#forecasts",
+      "captured_at": "2026-12-25T19:27:00+05:30",
+      "pro_verified": true,
+      "capture_method": "Rendered page text; exact required excerpts manually transferred to workspace parser input"
+    },
+    {
+      "url": "https://www.moneycontrol.com/india/stockpricequote/telecommunication-service-provider/vodafoneidea/IC8",
+      "captured_at": "2026-12-25T19:28:00+05:30",
+      "pro_verified": true,
+      "capture_method": "Rendered page text; exact required excerpts manually transferred to workspace parser input"
+    }
+  ],
+  "coverage": {
+    "requested": 1,
+    "both_complete": 1,
+    "tickertape": "22/22",
+    "moneycontrol": "8/8",
+    "regression_tests": "8/8 passed",
+    "cross_validation": "Passed scorecards, analysts, distinct triplets and signed movement verified against both pages"
+  },
+  "anomalies": [
+    {
+      "ticker": "IDEA",
+      "fields": [
+        "Revenue High Forecast (%)",
+        "Revenue Median Forecast (%)",
+        "Revenue Low Forecast (%)"
+      ],
+      "values": [
+        -52.56,
+        -53.75,
+        -54.88
+      ],
+      "baseline": "FY26 104.12 thousand crore",
+      "forecast_period": "March 2027",
+      "sources": [
+        "https://www.tickertape.in/stocks/vodafone-idea-VODA#forecasts",
+        "https://www.moneycontrol.com/india/stockpricequote/telecommunication-service-provider/vodafoneidea/IC8",
+        "https://www.myvi.in/documents/106724/172073/VIL-Q4-Financial-Results-16-05-2026.pdf",
+        "https://www.msei.in/SX-Content/Listing/Annual-Reports/2026/IDEA-2026.pdf",
+        "https://nsearchives.nseindia.com/corporate/IDEA_12112026184039_SEIntimationFinancialResults12112026.pdf"
+      ],
+      "checked_date": "2026-12-25",
+      "evidence": "FY26 audited consolidated revenue from operations 44873 crore; total income 45414 crore; exceptional gain 58607 crore primarily AGR obligation adjustment. Q2 FY27 operations revenue 11884 crore, +6.2% YoY. TT baseline not reconciled to audited revenue definition; published figures retained.",
+      "status": "unresolved",
+      "impact": "Revenue forecast can depress all five scores."
+    },
+    {
+      "ticker": "IDEA",
+      "fields": [
+        "EPS High Forecast (%)",
+        "EPS Median Forecast (%)",
+        "EPS Low Forecast (%)",
+        "Profitability",
+        "Valuation"
+      ],
+      "values": [
+        -143.96,
+        -149.55,
+        -154.62,
+        7.7,
+        6.3
+      ],
+      "sources": [
+        "https://www.tickertape.in/stocks/vodafone-idea-VODA#forecasts",
+        "https://www.moneycontrol.com/india/stockpricequote/telecommunication-service-provider/vodafoneidea/IC8",
+        "https://www.msei.in/SX-Content/Listing/Annual-Reports/2026/IDEA-2026.pdf",
+        "https://nsearchives.nseindia.com/corporate/IDEA_12112026184039_SEIntimationFinancialResults12112026.pdf"
+      ],
+      "checked_date": "2026-12-25",
+      "evidence": "FY26 exceptional gain 58607 crore primarily due to reduction of AGR deferred payment obligation; PBT 34548 crore vs prior loss 27368 crore. Source forecasts negative FY27 EPS vs positive FY26 baseline; MC forecasts FY27 EPS -2. TT profitability and valuation can reflect one-off reported gains.",
+      "status": "resolved with interpretation caveat",
+      "impact": "Scores may not represent recurring profitability; inputs unchanged."
+    },
+    {
+      "ticker": "IDEA",
+      "fields": [
+        "Strengths"
+      ],
+      "values": [
+        7
+      ],
+      "sources": [
+        "https://www.moneycontrol.com/india/stockpricequote/telecommunication-service-provider/vodafoneidea/IC8",
+        "https://nsearchives.nseindia.com/corporate/IDEA_12112026184039_SEIntimationFinancialResults12112026.pdf"
+      ],
+      "checked_date": "2026-12-25",
+      "evidence": "MC lists Company with No Debt among strengths, while Q2 company filing discusses bank debt and funding; MC underlying strength definition not independently confirmed. Count retained as published.",
+      "status": "unresolved",
+      "impact": "SWOT component may overstate strength."
+    }
+  ],
+  "anomaly_rows": 1,
+  "comments": "Tickertape revenue forecast -53.75% uses FY26 baseline ₹104,120 cr; audited consolidated operating revenue ₹44,873 cr and total income ₹45,414 cr. Baseline definition remains unconfirmed. EPS median -149.55% reflects positive FY26 reported earnings after ₹58,607 cr exceptional AGR-related gain versus FY27 expected loss. Valuation/profitability and growth scores may be distorted by non-recurring gain; published inputs retained. MC lists no debt as a strength despite disclosed bank debt; definition unconfirmed (SWOT score impact)."
+}

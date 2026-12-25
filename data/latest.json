@@ -1,18 +1,18 @@
 {
   "run_date": "2026-12-25",
   "as_of": "2026-12-24",
-  "coverage_label": "157/159 complete in both sources; Tickertape 99.31%, Moneycontrol 100%",
+  "coverage_label": "158/160 complete in both sources; IDEA incremental capture 100%",
   "coverage": {
-    "requested": 159,
-    "captured_both": 159,
-    "complete_both": 157,
+    "requested": 160,
+    "captured_both": 160,
+    "complete_both": 158,
     "tickertape_incomplete": [
       "WOCKPHARMA",
       "A2ZINFRA"
     ],
     "moneycontrol_incomplete": []
   },
-  "anomaly_rows": 64,
+  "anomaly_rows": 65,
   "profiles": [
     "Value",
     "Growth",
@@ -5585,6 +5585,52 @@
           "change": null
         }
       }
+    },
+    {
+      "ticker": "IDEA",
+      "profiles": {
+        "Value": {
+          "score": 24.4,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Growth": {
+          "score": 14.3,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Quality": {
+          "score": 30.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        },
+        "Momentum": {
+          "score": 14.1,
+          "grade": "Sell",
+          "previous_score": null,
+          "change": null
+        },
+        "Defensive": {
+          "score": 30.7,
+          "grade": "Underperform",
+          "previous_score": null,
+          "change": null
+        }
+      },
+      "anomaly": true,
+      "comments": "Tickertape revenue forecast -53.75% uses FY26 baseline ₹104,120 cr; audited consolidated operating revenue ₹44,873 cr and total income ₹45,414 cr. Baseline definition remains unconfirmed. EPS median -149.55% reflects positive FY26 reported earnings after ₹58,607 cr exceptional AGR-related gain versus FY27 expected loss. Valuation/profitability and growth scores may be distorted by non-recurring gain; published inputs retained. MC lists no debt as a strength despite disclosed bank debt; definition unconfirmed (SWOT score impact)."
+    }
+  ],
+  "incremental_updates": [
+    {
+      "ticker": "IDEA",
+      "run_date": "2026-12-25",
+      "as_of": "2026-12-24",
+      "manifest": "runs/2026-12-25/IDEA/manifest.json",
+      "anomaly_rows": 1
     }
   ]
 }

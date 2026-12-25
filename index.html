@@ -52,7 +52,7 @@ function fill(bodyId,emptyId,items,emptyText){
   const v=(s.profiles||{})[document.querySelector('#profile').value]||{};
   const tr=document.createElement('tr');
   const vals=[s.ticker,v.score??'—',v.grade??'Not in snapshot',v.previous_score??'—',v.change==null?'—':(Number(v.change)>0?'+':'')+Number(v.change).toFixed(1)];
-  vals.forEach((value,i)=>{const td=document.createElement('td');td.textContent=value;if(i===1&&v.score!=null)td.className=Number(value)>=50?'positive':'negative';if(i===2&&v.grade){const badge=document.createElement('span');badge.className='grade';badge.textContent=v.grade;td.replaceChildren(badge)}if(i===4&&v.change!=null)td.className=Number(v.change)>0?'positive':Number(v.change)<0?'negative':'';tr.appendChild(td)});
+  vals.forEach((value,i)=>{const td=document.createElement('td');td.textContent=value;if(i===0&&s.anomaly){const a=document.createElement('a');a.textContent=' ⚠ Review';a.href='runs/2026-12-25/IDEA/manifest.json';a.title=s.comments||'Review anomaly notes';a.style.color='#ffd166';a.style.fontSize='12px';td.appendChild(a)}if(i===1&&v.score!=null)td.className=Number(value)>=50?'positive':'negative';if(i===2&&v.grade){const badge=document.createElement('span');badge.className='grade';badge.textContent=v.grade;td.replaceChildren(badge)}if(i===4&&v.change!=null)td.className=Number(v.change)>0?'positive':Number(v.change)<0?'negative':'';tr.appendChild(td)});
   body.appendChild(tr);
  }
  empty.textContent=emptyText;empty.hidden=items.length>0;
