@@ -1,0 +1,13 @@
+test_forecast_contribution_accounts_for_analyst_coverage (test_scoring_profiles.ScoringProfilesTests.test_forecast_contribution_accounts_for_analyst_coverage) ... ok
+test_quality_input_uses_each_profiles_existing_weights (test_scoring_profiles.ScoringProfilesTests.test_quality_input_uses_each_profiles_existing_weights) ... ok
+test_rescoring_keeps_one_pair_per_profile_and_blank_inputs_zero (test_scoring_profiles.ScoringProfilesTests.test_rescoring_keeps_one_pair_per_profile_and_blank_inputs_zero) ... ok
+test_chart_fallback_preserves_existing_table_values (test_tickertape_forecasts.ForecastParsingTests.test_chart_fallback_preserves_existing_table_values) ... ok
+test_chart_percentages_stay_in_their_forecast_sections (test_tickertape_forecasts.ForecastParsingTests.test_chart_percentages_stay_in_their_forecast_sections) ... ok
+test_daily_change_percent_sign (test_tickertape_forecasts.ForecastParsingTests.test_daily_change_percent_sign) ... ok
+test_negative_eps_target_has_a_reported_growth_percentage (test_tickertape_forecasts.ForecastParsingTests.test_negative_eps_target_has_a_reported_growth_percentage) ... ok
+test_zero_percent_shown_only_in_chart (test_tickertape_forecasts.ForecastParsingTests.test_zero_percent_shown_only_in_chart) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.048s
+
+OK

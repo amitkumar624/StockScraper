@@ -1,0 +1,3 @@
+All stocks: scorecard and analyst data match between raw text and CSV.
+Price and Revenue forecasts are correctly distinct for all stocks.
+Fill rate: 96.6% (3505/3630 cells)
