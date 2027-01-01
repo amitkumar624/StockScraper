@@ -1,0 +1,23 @@
+Price_Hi == Rev_Hi: 0, Different: 153
+
+GAIL         HiFcst=+42.54%      MedFcst=+13.47%      LowFcst=-9.45%      
+             RevHi=+27.77%      RevMed=+6.20%       RevLow=-3.42%      
+             EPSHi=+115.92%     EPSMed=+81.23%      EPSLow=+58.69%     
+
+SJS          HiFcst=+27.16%      MedFcst=+20.69%      LowFcst=+8.84%      
+             RevHi=+17.49%      RevMed=+16.36%      RevLow=+10.93%     
+             EPSHi=+29.84%      EPSMed=+28.35%      EPSLow=+22.60%     
+
+HDFCBANK     HiFcst=+50.83%      MedFcst=+14.31%      LowFcst=-1.43%      
+             RevHi=-57.99%      RevMed=-59.93%      RevLow=-60.62%     
+             EPSHi=+13.06%      EPSMed=+7.00%       EPSLow=+3.37%      
+
+COALINDIA    HiFcst=+41.39%      MedFcst=+15.68%      LowFcst=-7.46%      
+             RevHi=+9.91%       RevMed=-0.54%       RevLow=-17.11%     
+             EPSHi=+26.68%      EPSMed=+12.18%      EPSLow=-12.20%     
+
+NTPC         HiFcst=+53.51%      MedFcst=+33.09%      LowFcst=+12.36%     
+             RevHi=+8.05%       RevMed=-5.27%       RevLow=-12.33%     
+             EPSHi=-3.35%       EPSMed=-19.84%      EPSLow=-24.73%     
+
+Total cells: 3630, Empty: 125, Fill rate: 96.6%
